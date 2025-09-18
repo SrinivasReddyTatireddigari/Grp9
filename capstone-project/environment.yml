@@ -1,0 +1,14 @@
+name: capstone-project
+channels:
+  - defaults
+dependencies:
+  - ipykernel
+  - jupyter
+  - matplotlib
+  - numpy
+  - openpyxl
+  - pandas
+  - plotly
+  - scikit-learn
+  - seaborn
+  - ydata-profiling

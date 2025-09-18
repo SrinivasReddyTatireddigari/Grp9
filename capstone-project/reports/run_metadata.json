@@ -1,0 +1,8 @@
+{
+  "timestamp": 1757447656,
+  "models_dir": "../models",
+  "reports_dir": "../reports",
+  "seed": 42,
+  "test_size": 0.2,
+  "k": 5
+}
